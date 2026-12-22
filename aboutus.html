@@ -26,7 +26,7 @@
       width: 100%;
       height: auto;
       border-radius: 8px;
-      display: block;
+      display: auto;
     }
 
     .text-box {
@@ -96,24 +96,18 @@
         margin-left: auto;
     }
 
-    @media (min-width: 769px) {
-        .hero-container:not(.history) .text-box {
-            text-align: right;
-        }
-    }
-
   </style>
 </head>
 <body>
     <h1>About Us</h1>
 
-    <div class="hero-container">
-        <div class="image-box">
-            <img src="https://placehold.co/800x600" alt="placeholder">
-        </div>
+    <div class="hero-container history">
         <div class="text-box">
             <h2>Our Mission - pLaceholder</h2>
             <p>placeholder paragraph</p>
+        </div>
+        <div class="image-box">
+            <img src="https://placehold.co/800x600" alt="placeholder">
         </div>
     </div>
 
