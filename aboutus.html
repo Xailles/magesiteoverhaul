@@ -39,11 +39,27 @@
         line-height: 1.6;
         color: #FFF
     }
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
 
   </style>
 </head>
 <body>
     <h1>About Us</h1>
+    <div class="container">
+        <div class="image box">
+            <img src="https://placeholder.com" alt="placeholder">
+        </div>
+        <div class="text box">
+            <h2>Our Mission - pLaceholder</h2>
+            <p>placeholder paragraph</p>
+        </div>
+    </div>
+    
 
 </body>
 </html>
