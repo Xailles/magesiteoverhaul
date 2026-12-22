@@ -84,11 +84,18 @@
         text-align: center;
     }
 
-    @media (min-width: 769px) {
-        .history .image-box {
-            text-align: right;
+       @media (min-width: 769px) {
+        .hero-container {
+            justify-content: center;
+            gap: min(16vw, 280px);
         }
-        .hero-container:not(.history) .text-box {
+        .text-box {
+            flex: 0 1 370px;
+        }
+        .image-box {
+            flex: 0 1 700px;
+        }
+        .history .text-box {
             text-align: right;
         }
     }
