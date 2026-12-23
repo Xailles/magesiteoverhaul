@@ -1,1 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Mage Robotics</title>
+  <style>
+    body {
+        background-color: #482796;
+        margin: 0;
+        font-family: "Atkinson Hyperlegible", sans-serif;
+    }
+    .hero-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      max-width: 1400px;
+      margin: 60px auto 120px auto;
+        padding : 20px;
+        font-family: Atkinson Hyperlegible;
+    }
+    .image-box {
+        flex: 1.6;
+    }
+    .image-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
 
+    .text-box {
+        flex: 1; 
+    }
+
+    .text-box h2 {
+        margin-top: 0;
+        font-size : 2rem;
+        color : #FFF
+    }
+
+    .text-box p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        color: #FFF
+    }
+    @media (max-width: 768px) {
+      .hero-container {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    .portraits {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 20px;
+        max-width: 1200px;
+        margin: 60px auto 120px auto;
+        padding: 0 20px;
+    }
+
+    .portraits img {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        border-radius: 6px;
+        display: block;
+    }
+
+    @media (max-width: 768px) {
+        .hero-container {
+            flex-direction: column;
+            gap: 20px;
+        }
+        .portraits {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    h1 {
+        color: #FFF;
+        font-family: Atkinson Hyperlegible;
+        text-align: center;
+    }
+
+       @media (min-width: 769px) {
+        .hero-container {
+            justify-content: center;
+            gap: min(16vw, 280px);
+        }
+        .text-box {
+            flex: 0 1 370px;
+        }
+        .image-box {
+            flex: 0 1 700px;
+        }
+        .history .text-box {
+            text-align: right;
+        }
+    }
+
+
+    .image-box img {
+        width: auto;
+        max-width: 100%;
+    }
+
+  </style>
+</head>
+<body>
+    <h1>About Us</h1>
+
+    <div class="hero-container">
+        <div class="image-box">
+            <img src="https://placehold.co/800x600" alt="placeholder">
+        </div>
+        <div class="text-box">
+            <h2>Our Mission - pLaceholder</h2>
+            <p>placeholder paragraph</p>
+        </div>
+    </div>
+
+    <div class="portraits">
+        <img src="https://portrait1.com" alt="Portrait 1">
+        <img src="https://portrait2.com" alt="Portrait 2">
+        <img src="https://portrait3.com" alt="Portrait 3">
+        <img src="https://portrait4.com" alt="Portrait 4">
+        <img src="https://portrait5.com" alt="Portrait 5">
+
+        <img src="https://portrait6.com" alt="Portrait 6">
+        <img src="https://portrait7.com" alt="Portrait 7">
+        <img src="https://portrait8.com" alt="Portrait 8">
+        <img src="https://portrait9.com" alt="Portrait 9">
+        <img src="https://portrait10.com" alt="Portrait 10">
+        
+        <img src="https://portrait11.com" alt="Portrait 11">
+        <img src="https://portrait12.com" alt="Portrait 12">
+        <img src="https://portrait13.com" alt="Portrait 13">
+    </div>
+
+    <div class="hero-container history">
+        <div class="text-box">
+            <h2>History-Placeholder</h2>
+            <p>History PLaceholder Paragraph</p>
+        </div>
+        <div class="image-box">
+            <img src="https://placehold.co/800x600" alt="placeholder">
+        </div>
+    </div>
+
+</body>
+</html>
