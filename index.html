@@ -8,17 +8,41 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
-    body {margin: 0; background-color: rgb(233, 213, 255)}
+    body {margin: 0; background-color: rgb(233, 213, 255); font-family: 'Atkinson Hyperlegible Next', sans-serif;}
     .container {max-width: 1100px; margin: 0 auto; padding: 0 24px;}
+    .nav {display: flex; align-items: center; justify-content: space-between; min-height: 60px;}
+    .nav-links {display: flex; align-items: center; gap: 20px;}
+    .nav-link {text-decoration: none; color: rgb(0, 0, 0); font-weight: 700; font-size: 1rem;}
+    .nav-contact {text-decoration: none; color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); padding: 10px 18px; font-weight: 700; font-size: 1rem; border: none; display: inline-block;}
     .site-header {display: flex; align-items: center; justify-content: space-between; min-height: 72px;}
     .site-title {margin: 0; font-family: 'Atkinson Hyperlegible Next', sans-serif; color: rgb(0, 0, 0); font-size: 1.5rem; font-weight: 700; text-align: left;}
     .site-title2 {margin: 0; font-family: 'Atkinson Hyperlegible Next', sans-serif; color: rgb(0, 0, 0); font-size: 1.25rem; font-weight: 700; text-align: right;}
+    .first-section {display: flex; align-items: center; justify-content: space-between; gap: 32px; padding-top: 32px; padding-bottom: 32px;}
+    .text-box {flex: 1; color: rgb(0, 0, 0);}
+    .logo {flex: 1; height: 300px; background-color: rgb(216, 180, 254); border: 2px dashed rgb(0, 0, 0); display: flex; align-items: center; justify-content: center; font-weight: 700;}
   </style>
 </head>
 <body style="background-color: rgb(233, 213, 255);">
+  <nav class="nav container">
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="aboutus.html" class="nav-link">About</a>
+      <a href="robot.html" class="nav-link">Qualifiers</a>
+      <a href="Robot.html" class="nav-link">Team</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-contact">Contact Us</a>
+  </nav>
   <header class="site-header container">
     <h1 class="site-title">Mage Robotics</h1>
     <h2 class="site-title2">FTC #36511</h2>
   </header>
+  <main class="first-section container">
+    <div class="text-box">
+      <h2>header</h2>
+      <p>text</p>
+    </div>
+    <div class="img-placeholder">logo</div>
+  </main>
 </body>
 </html>
