@@ -10,6 +10,7 @@
   <style>
     body {margin: 0; background-color: rgb(233, 213, 255); font-family: 'Atkinson Hyperlegible Next', sans-serif;}
     .container {max-width: 1100px; margin: 0 auto; padding: 0 24px;}
+    .nav-bg {width: 100%;background-color: rgb(216, 180, 254);}
     .nav {display: flex; align-items: center; justify-content: space-between; min-height: 60px;}
     .nav-links {display: flex; align-items: center; gap: 20px;}
     .nav-link {text-decoration: none; font-family: "Atkinson Hyperlegible Next", sans-serif; color: rgb(0, 0, 0); font-weight: 400; font-size: 1rem;}
@@ -23,16 +24,18 @@
   </style>
 </head>
 <body style="background-color: rgb(233, 213, 255);">
-  <nav class="nav container">
-    <div class="nav-links">
-      <a href="index.html" class="nav-link">Home</a>
-      <a href="aboutus.html" class="nav-link">About</a>
-      <a href="robot.html" class="nav-link">Qualifiers</a>
-      <a href="Robot.html" class="nav-link">Team</a>
-      <a href="contact.html" class="nav-link">Contact</a>
-    </div>
-    <a href="contact.html" class="nav-contact">Contact Us</a>
-  </nav>
+  <div class="nav-bg">
+    <nav class="nav container">
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="aboutus.html" class="nav-link">About</a>
+        <a href="robot.html" class="nav-link">Qualifiers</a>
+        <a href="Robot.html" class="nav-link">Team</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="nav-contact">Support Us</a>
+    </nav>
+  </div>
   <header class="site-header container">
     <h1 class="site-title">Mage Robotics</h1>
     <h2 class="site-title2">FTC #36511</h2>
