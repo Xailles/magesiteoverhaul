@@ -9,11 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Poppins:wght@400;500;600;700&family=Squada+One&display=swap" rel="stylesheet">
   <style>
     body {margin: 0; background-color: rgb(233, 213, 255); font-family: 'Atkinson Hyperlegible Next', sans-serif;}
-    .container {max-width: 1100px; margin: 0 auto; padding: 0 24px;}
-    .nav-bg {width: 100%;background-color: rgb(49, 7, 93);}
+    .section {max-width: 1100px; margin: 0 auto; padding: 0 24px;}
+    .nav-bg {width: 100%; background-color: rgb(49, 7, 93);}
     .nav {display: flex; align-items: center; justify-content: space-between; min-height: 60px;}
     .nav-links {display: flex; align-items: center; gap: 20px;}
     .nav-link {text-decoration: none; font-family: "Atkinson Hyperlegible Next", sans-serif; color: rgb(255, 255, 255); font-weight: 400; font-size: 1rem;}
+    .nav-right {display: flex; align-items: center; gap: 16px;}
+    .nav-social-section {display: flex; align-items: center; gap: 12px;}
+    .nav-social {height: 24px; width: 24px; object-fit: contain; display: block;}
     .nav-contact {text-decoration: none; color: rgb(255, 255, 255); background-color: rgb(112, 0, 198); padding: 10px 18px; font-weight: 400; font-size: 1rem; border: none; display: inline-block;}
     .site-header {display: flex; align-items: center; justify-content: space-between; min-height: 72px;}
     .site-title {margin: 20px 0; font-family: "Squada One", sans-serif; color: rgb(0, 0, 0); font-size: 4rem; font-weight: 400; text-align: left;}
@@ -21,33 +24,47 @@
     .mage-logo {height: 40px; width: auto; display: block;}
     .first-section {display: flex; align-items: center; justify-content: space-between; gap: 32px; padding-top: 32px; padding-bottom: 32px;}
     .text-box {flex: 1; color: rgb(0, 0, 0);}
-    .logo {flex: 1; height: 300px; background-color: rgb(216, 180, 254); border: 2px dashed rgb(0, 0, 0); display: flex; align-items: center; justify-content: center; font-weight: 400;}
   </style>
 </head>
-<body style="background-color: rgb(233, 213, 255);">
+<body>
   <div class="nav-bg">
-    <nav class="nav container">
+    <nav class="nav section">
       <div class="nav-links">
-        <a href="index.html"><img src="assets/Mage Robotics Media Design (5).png" alt="Mage Robotics Logo" class="mage-logo"></a>
+        <a href="index.html"><img src="assets/nav-mage-logo.png" alt="Mage Robotics Logo" class="mage-logo"></a>
         <a href="index.html" class="nav-link">Home</a>
         <a href="aboutus.html" class="nav-link">About</a>
         <a href="qualifiers.html" class="nav-link">Qualifiers</a>
         <a href="robot.html" class="nav-link">Robot</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </div>
-      <a href="contact.html" class="nav-contact">Support Us</a>
+
+      <div class="nav-right">
+        <div class="nav-social-section">
+          <a href="team@magerobotics.ca" target="_blank" rel="noopener noreferrer">
+            <img src="assets/nav-email-logo.png" alt="Email" class="nav-social">
+          </a>
+          <a href="https://www.instagram.com/magerobotics/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/nav-instagram-logo.png" alt="Instagram" class="nav-social">
+          </a>
+          <a href="https://www.linkedin.com/in/mage-robotics/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/nav-linkedin-logo.png" alt="LinkedIn" class="nav-social">
+          </a>
+        </div>
+        <a href="contact.html" class="nav-contact">Support Us</a>
+      </div>
     </nav>
   </div>
-  <header class="site-header container">
+
+  <header class="site-header section">
     <h1 class="site-title">Mage Robotics</h1>
     <h2 class="site-title2">FTC #36511</h2>
   </header>
-  <main class="first-section container">
+
+  <main class="first-section section">
     <div class="text-box">
       <h2>header</h2>
       <p>text</p>
     </div>
-    <div class="img-placeholder">logo</div>
   </main>
 </body>
 </html>
